@@ -1,8 +1,8 @@
 cascading.cuke is an open-source tool that lets you write [Cascading](http://www.cascading.org) workflow tests using [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin), the domain-specific language that's part of the [Cucumber](http://cukes.info/) project.
 
-Cucumber's goal is to support "Business-driven Development" (BDD), where teams can use something akin to plain English to describe how the systems should behavior, based on a context, some actions, and the expected results. To support this goal, Cucumber makes heavy use of the Ruby language and its support for dynamic code.
+Cucumber's goal is to support "Business-driven Development" (BDD), where teams can use something akin to plain English to describe how the systems should behave, based on a context, some actions, and the expected results. To support this goal, Cucumber makes heavy use of the Ruby language and its support for dynamic code.
 
-Cascading is based on Java, so we've created a much simpler environment that's optimized for specifically testing Cascading workflows. As such, we have a number of pre-defined "step definitions" that support creation of input data, the execution of workflows, and the validation of results.
+Cascading is based on Java, so we've created a much simpler environment that's optimized for specifically testing Cascading workflows. As such, we have a number of pre-defined "step definitions" that support creation of input data, the execution of Cascading workflows, and the validation of results.
 
 In order to take full advantage of cascading.cuke, some of your classes will need to implement extra interfaces that are used to make things like input data creation more generic.
 
