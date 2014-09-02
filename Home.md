@@ -18,25 +18,24 @@ This will execute the test steps contained in the `mytests.cuke` file, using the
 
 For a good list of Gherkin features, check out the [Behat documentation](http://docs.behat.org/en/latest/guides/1.gherkin.html). Here are the contents of the mytests.cuke file referenced above:
 
-`Feature: Count words`
-	`In order to determine statistics for the English language,`
-	`we need to count the occurrences of each individual word,`
-	`using input data from multiple text files.`
+`Feature: Count words
+	In order to determine statistics for the English language,
+	we need to count the occurrences of each individual word,
+	using input data from multiple text files.
 	
-	`Background:`
-		`Given text records in an "input" directory`
-			`| Test TEST test |`
-			`| The quick red fox jumped over the lazy brown dog. |`
-			`| brown cow |`
-		`And the input parameter for the WordCountTool tool is "input"`
-		`And the output parameter for the WordCountTool tool is "output"`
+	Background:
+		Given text records in an "input" directory
+			| Test TEST test |
+			| The quick red fox jumped over the lazy brown dog. |
+			| brown cow |
+		And the input parameter for the WordCountTool tool is "input"
+		And the output parameter for the WordCountTool tool is "output"
 		
-	`Scenario: Words should be lowercased before being counted`
-		`Then the results in "output" should have a record where "word" is "test" and "count" is 3`
+	Scenario: Words should be lowercased before being counted
+		Then the results in "output" should have a record where "word" is "test" and "count" is 3
 
-	`Scenario: Words should be counted across text lines`
-		`Then the results in "output" should have a record where "word" is "dog" and "count" is 2`
+	Scenario: Words should be counted across text lines
+		Then the results in "output" should have a record where "word" is "dog" and "count" is 2
 
-	`Scenario: Words should not include punctuation`
-		`Then the results in "output" should have a record where "word" is "dog" and "count" is 1`
-
+	Scenario: Words should not include punctuation
+		Then the results in "output" should have a record where "word" is "dog" and "count" is 1`
