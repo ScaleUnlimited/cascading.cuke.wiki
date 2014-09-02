@@ -18,7 +18,7 @@ This will execute the test steps contained in the `mytests.cuke` file, using the
 
 For a good list of Gherkin features, check out the [Behat documentation](http://docs.behat.org/en/latest/guides/1.gherkin.html). Here are the contents of the mytests.cuke file referenced above:
 
-`Feature: Count words
+<pre>Feature: Count words
 	In order to determine statistics for the English language,
 	we need to count the occurrences of each individual word,
 	using input data from multiple text files.
@@ -38,4 +38,5 @@ For a good list of Gherkin features, check out the [Behat documentation](http://
 		Then the results in "output" should have a record where "word" is "dog" and "count" is 2
 
 	Scenario: Words should not include punctuation
-		Then the results in "output" should have a record where "word" is "dog" and "count" is 1`
+		Then the results in "output" should have a record where "word" is "dog" and "count" is 1
+</pre>
