@@ -16,7 +16,11 @@ This will execute the test steps contained in the `mytests.cuke` file, using the
 
 # The Gherkin syntax
 
-For a good list of Gherkin features, check out the [Behat documentation](http://docs.behat.org/en/latest/guides/1.gherkin.html). Here are the contents of the mytests.cuke file referenced above:
+For a good list of Gherkin features, check out the [Behat documentation](http://docs.behat.org/en/latest/guides/1.gherkin.html).
+
+# An example file
+
+Here are the contents of the mytests.cuke file referenced above:
 
 <pre>Feature: Count words
 	In order to determine statistics for the English language,
