@@ -7,7 +7,8 @@
 3\. Make sure there are no pending changes (if so, commit and push them)
 * `% git status`
 
-4\. Take one of two paths, depending on whether this is a new minor version or not
+4\. Take one of three paths, depending on whether this is a pre-release, new minor version or update
+* If this is a pre-release, you're all set - just use master
 * If this is a new minor version, then create a branch for it
  * `% git checkout -b version-2.2`
 * If this is a bug fix release, then switch to the minor version branch and merge in all changes from master
