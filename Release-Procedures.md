@@ -19,12 +19,15 @@
 * `% bbedit pom.xml`
 * `% bbedit build.properties`
 
-6\. Build the release
+6\. Build the release, then verify that the resulting (local) jar is valid:
 * `% ant clean install`
+* `% jar tvf build/cascading.cuke-0.1.1.jar`
 
-7\. Commit your changes to your local git repository and the remote git repository
-* `% git commit -am "Releasing version 2.2.1"`
-* `% git push -u origin version-2.2`
+7\. Commit your changes to your local git repository and the remote git repository 
+* `% git commit -am "Releasing version 0.1.1"`
+* And then either a simple push (from master) or push to the branch
+ * `% git push`
+ * `% git push -u origin version-2.2`
 
 8\. Push the jar to conjars
 * `% scp -i ~/.ssh/id_rsa-conjars pom.xml build/cascading.cuke-2.2.1.jar repo@conjars.org:`
