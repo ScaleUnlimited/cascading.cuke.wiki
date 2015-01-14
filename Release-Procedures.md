@@ -15,30 +15,31 @@
  * `% git checkout version-2.2`
  * `% git merge master`
 
-5\. Edit version numbers (e.g 2.2.1, without any SNAPSHOT)
+5\. Edit version numbers (e.g 0.1.6, without any SNAPSHOT)
 * `% bbedit pom.xml`
 * `% bbedit build.properties`
 
 6\. Build the release, then verify that the resulting (local) jar is valid:
 * `% ant clean install`
-* `% jar tvf build/cascading.cuke-0.1.1.jar`
+* `% jar tvf build/cascading.cuke-0.1.6.jar`
 
 7\. Commit your changes to your local git repository and the remote git repository 
-* `% git commit -am "Releasing version 0.1.1"`
-* And then either a simple push (from master) or push to the branch
+* `% git commit -am "Releasing version 0.1.6"`
+* If releasing from master do a simple push:
  * `% git push`
+* Or push to the branch
  * `% git push -u origin version-2.2`
 
 8\. Push the jar to conjars
-* `% scp -i ~/.ssh/id_rsa-conjars pom.xml build/cascading.cuke-2.2.1.jar repo@conjars.org:`
+* `% scp pom.xml build/cascading.cuke-0.1.6.jar repo@conjars.org:`
 
 9\. Test the uploaded jar [optional]
-* `% rm -rf ~/.m2/repository/com/scaleunlimited/cascading.cuke/2.2.1`
-* modify a project that uses cascading.cuke to use version 2.2.1
+* `% rm -rf ~/.m2/repository/com/scaleunlimited/cascading.cuke/0.1.6`
+* modify a project that uses cascading.cuke to use version 0.1.6
 * build and verify the project
 
 10\. Tag the release
-* `% git tag -am "Tagging version 2.2.1" 2.2.1`
+* `% git tag -am "Tagging version 0.1.6" 0.1.6`
 * `% git push --tags`
 
 11\. Fix up version numbers.
@@ -57,5 +58,5 @@
  * Push the new minor version number
   * `% git commit -am "Reverting to SNAPSHOT version number after releasing from branch"`
   * `% git push`
-
+* If you 
 12\. Send out email to Cascading list, internal users
