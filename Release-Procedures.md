@@ -58,5 +58,4 @@
  * Push the new minor version number
   * `% git commit -am "Reverting to SNAPSHOT version number after releasing from branch"`
   * `% git push`
-* If you 
 12\. Send out email to Cascading list, internal users
